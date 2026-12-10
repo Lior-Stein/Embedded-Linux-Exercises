@@ -1,0 +1,10 @@
+/dts-v1/;
+/plugin/;
+
+&{/} {
+    trivmod {
+        compatible = "abra,trivmod";
+        #address-cells = <1>;
+        demo-flag;
+    };
+};
